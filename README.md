@@ -14,7 +14,7 @@ Features
 * View transaction history
 * Calculate income
 * Calculate total expenses
-* Display total expenses
+* Display remaining balance
 * Save transactions to a file
 * Load previously saved transactions
 
@@ -38,7 +38,7 @@ How to Run
 
 What I Learned
 
-While I developing BindR, I practiced:
+While developing BindR, I practiced:
 - Variables and data types
 - Conditional statements
 - Loops
@@ -51,7 +51,7 @@ While I developing BindR, I practiced:
 
 Project Purpose
 
-BindR was created as a Computer Science project to stregthen my C++
+BindR was created as a Computer Science project to strengthen my C++
 programming skills and demonstrate my understanding of fundamental 
 programming concepts.
 
